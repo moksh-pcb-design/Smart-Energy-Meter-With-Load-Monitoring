@@ -1,0 +1,33 @@
+ERC report (2026-06-09T19:51:25, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'Conn_01x19_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(3400 mils, 3350 mils): Symbol J1 [Conn_01x19_Pin]
+[lib_symbol_mismatch]: Symbol 'Conn_01x19_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(3850 mils, 3100 mils): Symbol J2 [Conn_01x19_Pin]
+[lib_symbol_mismatch]: Symbol 'Conn_01x03_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(6000 mils, 2300 mils): Symbol SENSOR1 [Conn_01x03_Pin]
+[lib_symbol_mismatch]: Symbol 'Conn_01x04_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(6000 mils, 3350 mils): Symbol J3 [Conn_01x04_Pin]
+[lib_symbol_mismatch]: Symbol 'Conn_01x03_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(6550 mils, 2300 mils): Symbol SENSOR2 [Conn_01x03_Pin]
+[lib_symbol_mismatch]: Symbol 'Conn_01x04_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(7900 mils, 3350 mils): Symbol RELAY1 [Conn_01x04_Pin]
+[lib_symbol_mismatch]: Symbol 'Conn_01x04_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(8000 mils, 2250 mils): Symbol J5 [Conn_01x04_Pin]
+
+ ** ERC messages: 7  Errors 0  Warnings 7
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
